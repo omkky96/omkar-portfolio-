@@ -1,5 +1,5 @@
 # Omkar Tekale – Portfolio (Phase 1–2: public frontend)
-
+Author - Omkar Tekale 
 Next.js 14 + TypeScript + Tailwind CSS. Build tested with `npm run build`.
 
 ## Run locally
